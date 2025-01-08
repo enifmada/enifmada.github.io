@@ -226,3 +226,22 @@ footer a {
 .clearfix {display: inline-block;}
 * html .clearfix {height: 1%;}
 .clearfix {display: block;}
+
+ .container {
+            display: flex;
+            gap: 20px;
+        }
+        .column {
+            text-align: center;
+            flex: 1;
+        }
+        .column img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        .column p {
+            margin-top: 10px;
+            font-size: 16px;
+            color: #333;
+        }
