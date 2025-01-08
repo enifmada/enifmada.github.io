@@ -25,6 +25,23 @@
             height: 100vh;
             background-color: #f4f4f4;
         }
+
+        .main-header {
+            margin-bottom: 150px;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) { /* For tablets and smaller screens */
+            .main-header {
+                margin-bottom: 100px;
+            }
+        }
+
+        @media (max-width: 480px) { /* For mobile devices */
+            .main-header {
+                margin-bottom: 50px;
+            }
+        }
         .container {
             display: flex;
             gap: 20px;
@@ -47,7 +64,7 @@
     </style>
 </head>
 <body>
-    <header>
+    <header class="main-header">
         <p style="font-size:20px">Hi! I'm Adam. I write code for a variety of purposes, including:</p>
     </header>
     <div></div>
