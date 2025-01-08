@@ -1,5 +1,3 @@
-title: I am Adam Fine
-description: Look upon my works, ye mighty, and laugh
 remote_theme: pages-themes/tactile@v0.2.0
 plugins:
 - jekyll-remote-theme
