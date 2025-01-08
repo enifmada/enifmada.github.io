@@ -1,5 +1,5 @@
 title: Adam Fine
-description: Test description
+description: Hi! I\'m Adam. I write code, including but not limited to the following purposes:
 remote_theme: pages-themes/tactile@v0.2.0
 plugins:
 - jekyll-remote-theme
