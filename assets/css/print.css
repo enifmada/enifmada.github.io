@@ -246,16 +246,16 @@ footer a {
             color: #333;
         }
 .center-container {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-}
-.email-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    }
+    .email-button {
         font-size: 18px;
         color: #ffffff;
         font-weight: bold;
         text-decoration: none;
-        border-radius: 0px;
+        border-radius: 1px;
         background-color: #98AFC7;
         border: 1px solid #98AFC7;
         display: inline-block;
