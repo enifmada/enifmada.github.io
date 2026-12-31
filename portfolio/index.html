@@ -1,0 +1,59 @@
+---
+layout: default
+title: A few selected figures
+---
+
+<style>
+/* Only what this page needs beyond the site styles in assets/css/style.scss. */
+*{box-sizing:border-box}
+#container .inner{width:94%;max-width:1680px}
+/* Column widths follow each image's proportions, so all three share one height. */
+.row{display:flex;gap:20px;align-items:flex-start;margin-top:20px}
+figure{min-width:0;flex:var(--r) 1 0}
+figure>a{display:block;background:#fff;border-radius:10px;padding:10px}
+figure img{display:block;width:100%;height:auto}
+figcaption h2{font-size:18px;line-height:1.3;margin:14px 0 6px}
+figcaption p,.about p{font-size:16px;color:#333;margin-bottom:12px}
+.about p{max-width:85ch}
+b{font-weight:bold}
+i{font-style:italic}
+sub{font-size:.75em;vertical-align:sub;line-height:0}
+@media(max-width:1000px){.row{flex-direction:column;gap:36px}figure{width:100%;max-width:760px;flex:none}}
+</style>
+
+<div class="row">
+<figure style="--r:1.241">
+<a href="fig1-modes-of-selection.png"><img src="fig1-modes-of-selection.png" width="2560" height="2063" alt="Map of selection modes defined by two parameters, s1 and s2, surrounded by six small plots of simulated variant frequency over 250 generations: recessive, additive, dominance, overdominance, underdominance and neutral."></a>
+<figcaption>
+<h2>Figure 1: The landscape of natural selection acting on a genetic variant</h2>
+<p>Each inset plot shows a 50 simulated genetic variants spread through a population due to natural selection, with the average frequency of the variant as a thicker line. There are five modes of selection, plus neutral evolution, where the variant has no fitness benefit. The central map shows how the mode depends on the two parameters my method estimates: the additive fitness effect of carrying one copy of the variant (s<sub>2</sub>) or two copies (s<sub>1</sub>).</p>
+<p>I designed this figure for non-expert audiences, to show visually how changing those parameters changes the course of natural selection.</p>
+</figcaption>
+</figure>
+
+<figure style="--r:1.008">
+<a href="fig3-method-validation.png"><img src="fig3-method-validation.png" width="2396" height="2378" alt="Four panels: boxplots of estimated against true selection coefficients, a Q-Q plot of p-values under neutral evolution, a table of AUC values by mode and selection strength, and a Q-Q plot of p-values when the mode is unknown."></a>
+<figcaption>
+<h2>Figure 3: Testing the method on simulated data</h2>
+<p>Performance of the method I developed on simulated evolutionary trajectories like those in Figure 1, intended for a technical audience.</p>
+<p><b>A:</b> Estimates of the selection coefficient (s) center on the true values, for a wide range of selection coefficient strengths. <b>B:</b> Under neutral evolution, p-values are well calibrated, as shown by a Q-Q plot. <b>C:</b> Power to distinguish selection from neutral evolution, measured by AUC, is high except when selection is very weak. <b>D:</b> When we attempt to classify trajectories by mode of selection, p-values are better fit by a χ²(1) distribution than a χ²(2) distribution and are slightly anti-conservative.</p>
+</figcaption>
+</figure>
+
+<figure style="--r:0.884">
+<a href="fig4-confusion-matrix.png"><img src="fig4-confusion-matrix.png" width="1967" height="2226" alt="Confusion matrix of simulated against classified mode of selection. Correct classification is 0.937 for neutral, 0.11 to 0.58 at s = 0.01, and 0.63 to 0.92 at s = 0.05."></a>
+<figcaption>
+<h2>Figure 4: Where the method works, and where it doesn’t</h2>
+<p>Confusion matrix for classifying trajectories by mode of selection. Perfect performance would be 1.0 in each orange-outlined cell and 0.0 everywhere else.</p>
+<p>The method correctly classifies 94% of neutral trajectories. It usually identifies the right mode when selection is strong (s = 0.05), but is unreliable when it is weak (s = 0.01).</p>
+</figcaption>
+</figure>
+</div>
+
+<hr>
+<section class="about">
+<p><b>My contribution:</b> I developed the method, ran the simulations, and made all three figures.</p>
+<p><b>Paper:</b> Fine AG, Steinrücken M (2025). A novel expectation-maximization approach to infer general diploid selection from time-series genetic data. <i>PLOS Genetics</i> 21(7): e1011769. <a href="https://doi.org/10.1371/journal.pgen.1011769">doi.org/10.1371/journal.pgen.1011769</a></p>
+<p>Figure 1 is revised from the published version. Figures 3 and 4 are from the paper, which is open access under the Creative Commons Attribution License.</p>
+<p><b>Code:</b> <a href="https://github.com/steinrue/EMSel">EMSel on GitHub</a> &nbsp;|&nbsp; <b>Home</b> <a href="../">enifmada.github.io</a> &nbsp;</p>
+</section>
