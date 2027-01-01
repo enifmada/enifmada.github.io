@@ -1,5 +1,4 @@
 title: "Adam Fine"
-description: "Hi! I'm Adam. I write code for a variety of purposes, including:"
 remote_theme: pages-themes/tactile@v0.2.0
 plugins:
 - jekyll-remote-theme
